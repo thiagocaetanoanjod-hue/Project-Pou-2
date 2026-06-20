@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Bichinho Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jogo do Bichinho Virtual</h1>
+        <div id="status">
+            <p>Nome do bichinho: <span id="nomeBichinho">---</span></p>
+            <p>Energia: <span id="energia">100</span></p>
+            <p>Fome: <span id="fome">30</span></p>
+            <p>Felicidade: <span id="felicidade">90</span></p>
+            <p>Cultura: <span id="cultura">50</span></p>
+            <p>Físico: <span id="fisico">50</span></p>
+        </div>
+
+        <div id="actions">
+            <button onclick="alimentar()">Alimentar</button>
+            <button onclick="brincar()">Brincar</button>
+            <button onclick="dormir()">Dormir</button>
+            <button onclick="passear()">Passear</button>
+            <button onclick="estudar()">Estudar</button>
+            <button onclick="natação()">Natação</button>
+            <button onclick="sair()">Sair</button>
+        </div>
+    </div>
+
+    <script src="code.py"></script>
+</body>
+</html>
